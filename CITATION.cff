@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: MEWE
+repository-code: https://github.com/ASSERT-KTH/MEWE
+authors:
+- family-names: Cabrera Arteaga
+  given-names: Javier
+- family-names: Laperdrix
+  given-names: Pierre
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: conference-paper
+  title: Multi-variant Execution at the Edge
+  authors:
+  - family-names: Cabrera Arteaga
+    given-names: Javier
+  - family-names: Laperdrix
+    given-names: Pierre
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2022
+  collection-title: 'MTD 2022: Proceedings of the 9th ACM Workshop on Moving Target Defense, co-located with CCS 2022'
+  doi: 10.1145/3560828.3564007
+  url: https://arxiv.org/abs/2108.08125
+  identifiers:
+  - type: other
+    value: arXiv:2108.08125
